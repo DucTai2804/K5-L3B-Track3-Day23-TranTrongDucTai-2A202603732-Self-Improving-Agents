@@ -1,8 +1,12 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "v0 qua được test công khai nhưng bỏ sót ca biên đầu vào rỗng, kích thước/cửa sổ không dương và phần dư cuối.",
+  "lesson": "For chunking, keep the final partial batch and reject empty input or nonpositive size. For deduplication and moving averages, preserve first-seen encounter order (supporting list items and reverse), drop the sentinel, and reject nonpositive windows or windows larger than the input.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0",
+    "dev-chunk-f227677edf"
+  ],
+  "predicted_delta_pp": 15.0,
+  "predicted_token_change_pct": 8.0
 }
