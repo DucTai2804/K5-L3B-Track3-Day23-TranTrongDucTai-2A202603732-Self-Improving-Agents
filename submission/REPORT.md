@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Giữ ngưỡng chuẩn theo BENCHMARK.md: yêu cầu tăng ròng tối thiểu 4/40 bài (+10 pp) để rõ rệt, tối đa 2 bài hỏng, không làm hỏng bài protected hay gây lỗi critical, và tăng token không quá 20% để tránh nhồi ngữ cảnh. Đặt require_significance=false nhưng vẫn báo p-value và CI 90% (alpha=0.10). |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
